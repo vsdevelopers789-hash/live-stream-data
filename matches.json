@@ -708,34 +708,36 @@
       "serversVisible": true,
       "links": [
         {
+          "id": "src_1794921796408_i7s92:AMZNDA95:server",
           "name": "2nd Test - Day 4 - 30 Nov 2026",
           "channelName": "2nd Test - Day 4 - 30 Nov 2026",
-          "channelId": "AMZNDA95",
           "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd|drmLicense=97c3b7b8cef4db4f59ab9b91b2c69a68%3Aef22d247c65a0f8ead4de2fbdcbccea4",
-          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
           "headers": {},
-          "playerType": "file",
           "isBrowser": false,
+          "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1
+          "pos": 1,
+          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
+          "channelId": "AMZNDA95"
         }
       ],
       "servers": [
         {
+          "id": "src_1794921796408_i7s92:AMZNDA95:server",
           "name": "2nd Test - Day 4 - 30 Nov 2026",
           "channelName": "2nd Test - Day 4 - 30 Nov 2026",
-          "channelId": "AMZNDA95",
           "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd|drmLicense=97c3b7b8cef4db4f59ab9b91b2c69a68%3Aef22d247c65a0f8ead4de2fbdcbccea4",
-          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
           "headers": {},
-          "playerType": "file",
           "isBrowser": false,
+          "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1
+          "pos": 1,
+          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
+          "channelId": "AMZNDA95"
         }
       ],
       "pos": 3,
@@ -770,34 +772,36 @@
       "serversVisible": true,
       "links": [
         {
+          "id": "src_1794922668394_vblpy:AMZNDA95:server",
           "name": "2nd Test - Day 4 - 30 Nov 2026",
           "channelName": "2nd Test - Day 4 - 30 Nov 2026",
-          "channelId": "AMZNDA95",
           "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd|drmLicense=97c3b7b8cef4db4f59ab9b91b2c69a68%3Aef22d247c65a0f8ead4de2fbdcbccea4",
-          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
           "headers": {},
-          "playerType": "file",
           "isBrowser": false,
+          "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1
+          "pos": 1,
+          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
+          "channelId": "AMZNDA95"
         }
       ],
       "servers": [
         {
+          "id": "src_1794922668394_vblpy:AMZNDA95:server",
           "name": "2nd Test - Day 4 - 30 Nov 2026",
           "channelName": "2nd Test - Day 4 - 30 Nov 2026",
-          "channelId": "AMZNDA95",
           "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd|drmLicense=97c3b7b8cef4db4f59ab9b91b2c69a68%3Aef22d247c65a0f8ead4de2fbdcbccea4",
-          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
           "headers": {},
-          "playerType": "file",
           "isBrowser": false,
+          "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1
+          "pos": 1,
+          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
+          "channelId": "AMZNDA95"
         }
       ],
       "pos": 5,

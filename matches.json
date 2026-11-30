@@ -349,9 +349,9 @@
       "finishedDate": "",
       "isOthers": false,
       "status": "live",
-      "time": "3:30 AM BDT",
-      "timezone": "Asia/Kolkata",
-      "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
+      "time": "",
+      "timezone": "Asia/Calcutta",
+      "drm_key": "",
       "pos": 2,
       "visible": true,
       "serversVisible": true,
@@ -360,147 +360,107 @@
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV fastly_server1)",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 1,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV amazon_server1)",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 2,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV akamai_server1)",
           "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 3,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV cloudfront_server1)",
           "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 4,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (Alpha Cloudfront Server 2)",
           "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 5,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         }
       ],
       "servers": [
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV fastly_server1)",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 1,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV amazon_server1)",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 2,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV akamai_server1)",
           "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 3,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (CnpTV cloudfront_server1)",
           "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 4,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         },
         {
           "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India (Alpha Cloudfront Server 2)",
           "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmLicense=bc9a3702a01b3be164436b8954a2fbbb%3A2416a00c47bd045286c8592295865bd7",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 5,
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
+          "sourceManaged": true
         }
       ],
-      "_createdLocally": 1796002319199
+      "_createdLocally": 1796035702951,
+      "inningsBadgeEnabled": false,
+      "infoImage": "",
+      "othersText": "",
+      "scoreUrl": "",
+      "selected_match_id": "",
+      "assigned_api_key": "",
+      "autoFinishTime": "",
+      "streamTimerDuration": 5,
+      "streamTimerStartedAt": null,
+      "sourceLabel": "",
+      "isChannelCard": false,
+      "isNetworkCard": false,
+      "channelId": "",
+      "channelName": "",
+      "channelLogo": "",
+      "sourceRemovedServerKeys": [],
+      "sourceOverrides": {
+        "time": true,
+        "timezone": true
+      }
     },
     {
       "id": "network_src_1794921796408_i7s92",
@@ -520,7 +480,7 @@
       "groupTitle": "Others",
       "t1": "Willow",
       "t2": "",
-      "t1_img": "",
+      "t1_img": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/West_Indies_Cricket_Board_Flag.svg/320px-West_Indies_Cricket_Board_Flag.svg.png",
       "t2_img": "",
       "isLive": true,
       "isFinished": false,
@@ -531,40 +491,52 @@
       "serversVisible": true,
       "links": [
         {
-          "id": "src_1794921796408_i7s92:AMZNDA95:server",
           "name": "2nd Test - Day 4 - 30 Nov 2026",
-          "channelName": "2nd Test - Day 4 - 30 Nov 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd|drmLicense=97c3b7b8cef4db4f59ab9b91b2c69a68%3Aef22d247c65a0f8ead4de2fbdcbccea4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 1,
-          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
-          "channelId": "AMZNDA95"
+          "sourceManaged": true
         }
       ],
       "servers": [
         {
-          "id": "src_1794921796408_i7s92:AMZNDA95:server",
           "name": "2nd Test - Day 4 - 30 Nov 2026",
-          "channelName": "2nd Test - Day 4 - 30 Nov 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd|drmLicense=97c3b7b8cef4db4f59ab9b91b2c69a68%3Aef22d247c65a0f8ead4de2fbdcbccea4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
           "visible": true,
+          "isBrowser": false,
           "pos": 1,
-          "drm_key": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4",
-          "channelId": "AMZNDA95"
+          "sourceManaged": true
         }
       ],
       "pos": 3,
-      "_createdLocally": 1796002371104
+      "_createdLocally": 1796035721854,
+      "t1_score": "",
+      "t2_score": "",
+      "ticker": "",
+      "tickerEnabled": false,
+      "inningsBadgeEnabled": false,
+      "innings": "",
+      "infoImage": "",
+      "othersText": "",
+      "scoreUrl": "",
+      "selected_match_id": "",
+      "assigned_api_key": "",
+      "drm_key": "",
+      "finishedDate": "",
+      "timezone": "Asia/Calcutta",
+      "autoFinishTime": "",
+      "streamTimerEnabled": false,
+      "streamTimerDuration": 5,
+      "streamTimerStartedAt": null,
+      "sourceMatchId": "",
+      "channelId": "",
+      "sourceRemovedServerKeys": [
+        "AMZNDA95::2nd Test - Day 4 - 30 Nov 2026"
+      ],
+      "sourceOverrides": {
+        "timezone": true
+      }
     }
   ],
   "deleted_matches": []

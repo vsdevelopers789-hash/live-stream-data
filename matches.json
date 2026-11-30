@@ -742,7 +742,9 @@
       ],
       "pos": 3,
       "_createdLocally": 1796002582844
-    },
+    }
+  ],
+  "deleted_matches": [
     {
       "id": "network_src_1794922668394_vblpy",
       "fb_key": "network_src_1794922668394_vblpy",
@@ -761,14 +763,14 @@
       "groupTitle": "Others",
       "t1": "Willow Sonu-2",
       "t2": "",
-      "t1_img": "",
+      "t1_img": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/West_Indies_Cricket_Board_Flag.svg/320px-West_Indies_Cricket_Board_Flag.svg.png",
       "t2_img": "",
       "isLive": true,
       "isFinished": false,
       "isOthers": false,
       "status": "live",
       "time": "",
-      "visible": true,
+      "visible": false,
       "serversVisible": true,
       "links": [
         {
@@ -807,6 +809,5 @@
       "pos": 5,
       "_createdLocally": 1796002601490
     }
-  ],
-  "deleted_matches": []
+  ]
 }

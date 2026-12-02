@@ -559,21 +559,6 @@
           "pos": 1,
           "drm_key": "3e7bf116706d82cd50445713419833d5:c4e87814537aa52ceb50744dd5913e64",
           "channelId": "AMZN2FB7"
-        },
-        {
-          "id": "src_1794921796408_i7s92:B0HSLGBR66:server",
-          "name": "ICC Women's Champions Trophy  - ICC Women's Champions Trophy - Schedule Launch Show",
-          "channelName": "ICC Women's Champions Trophy  - ICC Women's Champions Trophy - Schedule Launch Show",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5eb15da4-9104-492a-8f34-d6bff79dac0f/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/rhupfukr5o/out/v1/8011848e95c24bae99b5fc8d215779ad/cenc.mpd|drmLicense=688e05e28c6ff0086071d7cbe06706bf%3A01c33a5127829c7277e5e157a6249476",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "688e05e28c6ff0086071d7cbe06706bf:01c33a5127829c7277e5e157a6249476",
-          "channelId": "B0HSLGBR66"
         }
       ],
       "servers": [
@@ -606,21 +591,6 @@
           "pos": 1,
           "drm_key": "3e7bf116706d82cd50445713419833d5:c4e87814537aa52ceb50744dd5913e64",
           "channelId": "AMZN2FB7"
-        },
-        {
-          "id": "src_1794921796408_i7s92:B0HSLGBR66:server",
-          "name": "ICC Women's Champions Trophy  - ICC Women's Champions Trophy - Schedule Launch Show",
-          "channelName": "ICC Women's Champions Trophy  - ICC Women's Champions Trophy - Schedule Launch Show",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5eb15da4-9104-492a-8f34-d6bff79dac0f/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/rhupfukr5o/out/v1/8011848e95c24bae99b5fc8d215779ad/cenc.mpd|drmLicense=688e05e28c6ff0086071d7cbe06706bf%3A01c33a5127829c7277e5e157a6249476",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "688e05e28c6ff0086071d7cbe06706bf:01c33a5127829c7277e5e157a6249476",
-          "channelId": "B0HSLGBR66"
         }
       ],
       "pos": 3,

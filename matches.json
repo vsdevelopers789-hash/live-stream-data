@@ -531,36 +531,36 @@
       "serversVisible": true,
       "links": [
         {
-          "id": "src_1794921796408_i7s92:AMZNA704:server",
-          "name": "Capital.com Australian Open - Day 1 - 3 Dec 2026",
-          "channelName": "Capital.com Australian Open - Day 1 - 3 Dec 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b6c2697b-24be-4725-ad1c-a7bcae69f804/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd|drmLicense=023493deca2555fbfc85a55c670619f9%3A4615d7daae31291b2118ff65535cb3aa",
+          "id": "src_1794921796408_i7s92:AMZNB30A:server",
+          "name": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026",
+          "channelName": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026",
+          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.93c09179-e11c-4f01-a36b-b38b3e04d10a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd|drmLicense=ec8fc0096b7c8c2cb3fc04dcfa50580d%3A14bc9d3104981aa6424397b5122c10f1",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
           "pos": 1,
-          "drm_key": "023493deca2555fbfc85a55c670619f9:4615d7daae31291b2118ff65535cb3aa",
-          "channelId": "AMZNA704"
+          "drm_key": "ec8fc0096b7c8c2cb3fc04dcfa50580d:14bc9d3104981aa6424397b5122c10f1",
+          "channelId": "AMZNB30A"
         }
       ],
       "servers": [
         {
-          "id": "src_1794921796408_i7s92:AMZNA704:server",
-          "name": "Capital.com Australian Open - Day 1 - 3 Dec 2026",
-          "channelName": "Capital.com Australian Open - Day 1 - 3 Dec 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b6c2697b-24be-4725-ad1c-a7bcae69f804/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/6q1t0qho6n/out/v1/0a26a44befe848748ad1b95d1833ecbb/cenc.mpd|drmLicense=023493deca2555fbfc85a55c670619f9%3A4615d7daae31291b2118ff65535cb3aa",
+          "id": "src_1794921796408_i7s92:AMZNB30A:server",
+          "name": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026",
+          "channelName": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026",
+          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.93c09179-e11c-4f01-a36b-b38b3e04d10a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/sbp9lyggll/out/v1/b935e5bf889346bbb3040b09138a57ad/cenc.mpd|drmLicense=ec8fc0096b7c8c2cb3fc04dcfa50580d%3A14bc9d3104981aa6424397b5122c10f1",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
           "pos": 1,
-          "drm_key": "023493deca2555fbfc85a55c670619f9:4615d7daae31291b2118ff65535cb3aa",
-          "channelId": "AMZNA704"
+          "drm_key": "ec8fc0096b7c8c2cb3fc04dcfa50580d:14bc9d3104981aa6424397b5122c10f1",
+          "channelId": "AMZNB30A"
         }
       ],
       "pos": 3,

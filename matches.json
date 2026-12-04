@@ -1818,21 +1818,6 @@
           "channelId": "TENNIS | EVENTO"
         },
         {
-          "id": "src_1794935691924_dl4bl:1:server",
-          "name": "GOLF EVENTO",
-          "channelName": "GOLF EVENTO",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmLicense=ab47a175b1912a7985daab1ac3ea160a",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "ab47a175b1912a7985daab1ac3ea160a",
-          "channelId": "1"
-        },
-        {
           "id": "src_1794935691924_dl4bl:2:server",
           "name": "SPORTS LIVE",
           "channelName": "SPORTS LIVE",
@@ -1849,6 +1834,36 @@
         },
         {
           "id": "src_1794935691924_dl4bl:3:server",
+          "name": "Snooker",
+          "channelName": "Snooker",
+          "logo": "",
+          "url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmLicense=4b80724d0ef86bcb2c21f7999d67739d",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "channelId": "3"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:4:server",
+          "name": "ILT20",
+          "channelName": "ILT20",
+          "logo": "",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd|drmLicense=9376e065f14fada72557838d5cbb7002",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "9376e065f14fada72557838d5cbb7002",
+          "channelId": "4"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:24:server",
           "name": "ISCHGL",
           "channelName": "ISCHGL",
           "logo": "",
@@ -1860,40 +1875,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "11184b37c42d384033b966dbea535b4f",
-          "channelId": "3"
+          "channelId": "24"
         },
         {
-          "id": "src_1794935691924_dl4bl:7:server",
-          "name": "Winter Sports",
-          "channelName": "Winter Sports",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmLicense=d02feac8a999bd06bf4059bf33411749",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "d02feac8a999bd06bf4059bf33411749",
-          "channelId": "7"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:10:server",
-          "name": "Formula 1 Grand Prix",
-          "channelName": "Formula 1 Grand Prix",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmLicense=22a1444b3da18e139191665b3d652835",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "22a1444b3da18e139191665b3d652835",
-          "channelId": "10"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:12:server",
+          "id": "src_1794935691924_dl4bl:27:server",
           "name": "GROMDA",
           "channelName": "GROMDA",
           "logo": "",
@@ -1905,25 +1890,55 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "12"
+          "channelId": "27"
         },
         {
-          "id": "src_1794935691924_dl4bl:25:server",
-          "name": "DARTS PDC",
-          "channelName": "DARTS PDC",
+          "id": "src_1794935691924_dl4bl:41:server",
+          "name": "TNA iMPACT",
+          "channelName": "TNA iMPACT",
           "logo": "",
-          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmLicense=7ed06b6908edc372f2cb8ef2df2615d0",
+          "url": "https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "",
+          "channelId": "41"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:61:server",
+          "name": "MotorGP",
+          "channelName": "MotorGP",
+          "logo": "",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmLicense=567c863bc12eb74788ea74888c042e1b",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
           "pos": 1,
-          "drm_key": "7ed06b6908edc372f2cb8ef2df2615d0",
-          "channelId": "25"
+          "drm_key": "567c863bc12eb74788ea74888c042e1b",
+          "channelId": "61"
         },
         {
-          "id": "src_1794935691924_dl4bl:26:server",
+          "id": "src_1794935691924_dl4bl:63:server",
+          "name": "Formula 1 Grand Prix",
+          "channelName": "Formula 1 Grand Prix",
+          "logo": "",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmLicense=22a1444b3da18e139191665b3d652835",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "22a1444b3da18e139191665b3d652835",
+          "channelId": "63"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:65:server",
           "name": "One Friday Fights",
           "channelName": "One Friday Fights",
           "logo": "",
@@ -1935,25 +1950,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "37683aadc75b1450efa82d62c647984d",
-          "channelId": "26"
+          "channelId": "65"
         },
         {
-          "id": "src_1794935691924_dl4bl:30:server",
-          "name": "Snooker",
-          "channelName": "Snooker",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmLicense=643e5474d9edd87c7d9091c8c97994ca",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "643e5474d9edd87c7d9091c8c97994ca",
-          "channelId": "30"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:34:server",
+          "id": "src_1794935691924_dl4bl:66:server",
           "name": "ONE",
           "channelName": "ONE",
           "logo": "",
@@ -1965,40 +1965,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "37683aadc75b1450efa82d62c647984d",
-          "channelId": "34"
+          "channelId": "66"
         },
         {
-          "id": "src_1794935691924_dl4bl:37:server",
-          "name": "ILT20",
-          "channelName": "ILT20",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmLicense=d02feac8a999bd06bf4059bf33411749",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "d02feac8a999bd06bf4059bf33411749",
-          "channelId": "37"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:53:server",
-          "name": "Beaver Creek | Men's Downhill",
-          "channelName": "Beaver Creek | Men's Downhill",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmLicense=643e5474d9edd87c7d9091c8c97994ca",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "643e5474d9edd87c7d9091c8c97994ca",
-          "channelId": "53"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:79:server",
+          "id": "src_1794935691924_dl4bl:71:server",
           "name": "WWE SmackDown LIVE",
           "channelName": "WWE SmackDown LIVE",
           "logo": "",
@@ -2010,10 +1980,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "79"
+          "channelId": "71"
         },
         {
-          "id": "src_1794935691924_dl4bl:85:server",
+          "id": "src_1794935691924_dl4bl:72:server",
           "name": "BKFC Fighting LIVE",
           "channelName": "BKFC Fighting LIVE",
           "logo": "",
@@ -2025,10 +1995,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "78a6c0a41972dfdba2145ae0ad4bd681",
-          "channelId": "85"
+          "channelId": "72"
         },
         {
-          "id": "src_1794935691924_dl4bl:95:server",
+          "id": "src_1794935691924_dl4bl:74:server",
           "name": "BBL Women's",
           "channelName": "BBL Women's",
           "logo": "",
@@ -2040,10 +2010,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "f6d81cac26c3f60b8da2f8cec8ed41fa",
-          "channelId": "95"
+          "channelId": "74"
         },
         {
-          "id": "src_1794935691924_dl4bl:120:server",
+          "id": "src_1794935691924_dl4bl:77:server",
           "name": "College GameDay",
           "channelName": "College GameDay",
           "logo": "",
@@ -2055,10 +2025,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "120"
+          "channelId": "77"
         },
         {
-          "id": "src_1794935691924_dl4bl:175:server",
+          "id": "src_1794935691924_dl4bl:85:server",
           "name": "AEW Collision",
           "channelName": "AEW Collision",
           "logo": "",
@@ -2070,10 +2040,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "175"
+          "channelId": "85"
         },
         {
-          "id": "src_1794935691924_dl4bl:180:server",
+          "id": "src_1794935691924_dl4bl:87:server",
           "name": "WWE RAW LIVE",
           "channelName": "WWE RAW LIVE",
           "logo": "",
@@ -2085,10 +2055,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "180"
+          "channelId": "87"
         },
         {
-          "id": "src_1794935691924_dl4bl:181:server",
+          "id": "src_1794935691924_dl4bl:88:server",
           "name": "AEW Dynamite LIVE",
           "channelName": "AEW Dynamite LIVE",
           "logo": "",
@@ -2100,10 +2070,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "e5250924f4b738905f7163a0134587a7",
-          "channelId": "181"
+          "channelId": "88"
         },
         {
-          "id": "src_1794935691924_dl4bl:185:server",
+          "id": "src_1794935691924_dl4bl:92:server",
           "name": "SailGP",
           "channelName": "SailGP",
           "logo": "",
@@ -2115,10 +2085,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "7de70b7e6a4f8b1bef9bbb8f0b5ae7fa",
-          "channelId": "185"
+          "channelId": "92"
         },
         {
-          "id": "src_1794935691924_dl4bl:187:server",
+          "id": "src_1794935691924_dl4bl:94:server",
           "name": "ILT T20",
           "channelName": "ILT T20",
           "logo": "",
@@ -2130,37 +2100,22 @@
           "visible": true,
           "pos": 1,
           "drm_key": "9376e065f14fada72557838d5cbb7002",
-          "channelId": "187"
+          "channelId": "94"
         },
         {
-          "id": "src_1794935691924_dl4bl:188:server",
-          "name": "Nedbank Golf Challenge - Day 2",
-          "channelName": "Nedbank Golf Challenge - Day 2",
+          "id": "src_1794935691924_dl4bl:1:server",
+          "name": "GOLF EVENTO",
+          "channelName": "GOLF EVENTO",
           "logo": "",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796417301~acl=/*~id=59490023225680663012524080472827~hmac=348c0dc223af1e1c5cf3443dc29c3b057bd3c2fe7151e3184857625692f27cd8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "188"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:199:server",
-          "name": "WWE Friday Night SmackDown",
-          "channelName": "WWE Friday Night SmackDown",
-          "logo": "",
-          "url": "https://trendy48.site/embed/m-wwe-friday-night-smackdown-1205",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmLicense=ab47a175b1912a7985daab1ac3ea160a",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "199"
+          "pos": 2,
+          "drm_key": "ab47a175b1912a7985daab1ac3ea160a",
+          "channelId": "1"
         }
       ],
       "servers": [
@@ -2180,21 +2135,6 @@
           "channelId": "TENNIS | EVENTO"
         },
         {
-          "id": "src_1794935691924_dl4bl:1:server",
-          "name": "GOLF EVENTO",
-          "channelName": "GOLF EVENTO",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmLicense=ab47a175b1912a7985daab1ac3ea160a",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "ab47a175b1912a7985daab1ac3ea160a",
-          "channelId": "1"
-        },
-        {
           "id": "src_1794935691924_dl4bl:2:server",
           "name": "SPORTS LIVE",
           "channelName": "SPORTS LIVE",
@@ -2211,6 +2151,36 @@
         },
         {
           "id": "src_1794935691924_dl4bl:3:server",
+          "name": "Snooker",
+          "channelName": "Snooker",
+          "logo": "",
+          "url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmLicense=4b80724d0ef86bcb2c21f7999d67739d",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "channelId": "3"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:4:server",
+          "name": "ILT20",
+          "channelName": "ILT20",
+          "logo": "",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd|drmLicense=9376e065f14fada72557838d5cbb7002",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "9376e065f14fada72557838d5cbb7002",
+          "channelId": "4"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:24:server",
           "name": "ISCHGL",
           "channelName": "ISCHGL",
           "logo": "",
@@ -2222,40 +2192,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "11184b37c42d384033b966dbea535b4f",
-          "channelId": "3"
+          "channelId": "24"
         },
         {
-          "id": "src_1794935691924_dl4bl:7:server",
-          "name": "Winter Sports",
-          "channelName": "Winter Sports",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmLicense=d02feac8a999bd06bf4059bf33411749",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "d02feac8a999bd06bf4059bf33411749",
-          "channelId": "7"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:10:server",
-          "name": "Formula 1 Grand Prix",
-          "channelName": "Formula 1 Grand Prix",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmLicense=22a1444b3da18e139191665b3d652835",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "22a1444b3da18e139191665b3d652835",
-          "channelId": "10"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:12:server",
+          "id": "src_1794935691924_dl4bl:27:server",
           "name": "GROMDA",
           "channelName": "GROMDA",
           "logo": "",
@@ -2267,25 +2207,55 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "12"
+          "channelId": "27"
         },
         {
-          "id": "src_1794935691924_dl4bl:25:server",
-          "name": "DARTS PDC",
-          "channelName": "DARTS PDC",
+          "id": "src_1794935691924_dl4bl:41:server",
+          "name": "TNA iMPACT",
+          "channelName": "TNA iMPACT",
           "logo": "",
-          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmLicense=7ed06b6908edc372f2cb8ef2df2615d0",
+          "url": "https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "",
+          "channelId": "41"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:61:server",
+          "name": "MotorGP",
+          "channelName": "MotorGP",
+          "logo": "",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmLicense=567c863bc12eb74788ea74888c042e1b",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
           "pos": 1,
-          "drm_key": "7ed06b6908edc372f2cb8ef2df2615d0",
-          "channelId": "25"
+          "drm_key": "567c863bc12eb74788ea74888c042e1b",
+          "channelId": "61"
         },
         {
-          "id": "src_1794935691924_dl4bl:26:server",
+          "id": "src_1794935691924_dl4bl:63:server",
+          "name": "Formula 1 Grand Prix",
+          "channelName": "Formula 1 Grand Prix",
+          "logo": "",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmLicense=22a1444b3da18e139191665b3d652835",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "22a1444b3da18e139191665b3d652835",
+          "channelId": "63"
+        },
+        {
+          "id": "src_1794935691924_dl4bl:65:server",
           "name": "One Friday Fights",
           "channelName": "One Friday Fights",
           "logo": "",
@@ -2297,25 +2267,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "37683aadc75b1450efa82d62c647984d",
-          "channelId": "26"
+          "channelId": "65"
         },
         {
-          "id": "src_1794935691924_dl4bl:30:server",
-          "name": "Snooker",
-          "channelName": "Snooker",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmLicense=643e5474d9edd87c7d9091c8c97994ca",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "643e5474d9edd87c7d9091c8c97994ca",
-          "channelId": "30"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:34:server",
+          "id": "src_1794935691924_dl4bl:66:server",
           "name": "ONE",
           "channelName": "ONE",
           "logo": "",
@@ -2327,40 +2282,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "37683aadc75b1450efa82d62c647984d",
-          "channelId": "34"
+          "channelId": "66"
         },
         {
-          "id": "src_1794935691924_dl4bl:37:server",
-          "name": "ILT20",
-          "channelName": "ILT20",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmLicense=d02feac8a999bd06bf4059bf33411749",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "d02feac8a999bd06bf4059bf33411749",
-          "channelId": "37"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:53:server",
-          "name": "Beaver Creek | Men's Downhill",
-          "channelName": "Beaver Creek | Men's Downhill",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmLicense=643e5474d9edd87c7d9091c8c97994ca",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "643e5474d9edd87c7d9091c8c97994ca",
-          "channelId": "53"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:79:server",
+          "id": "src_1794935691924_dl4bl:71:server",
           "name": "WWE SmackDown LIVE",
           "channelName": "WWE SmackDown LIVE",
           "logo": "",
@@ -2372,10 +2297,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "79"
+          "channelId": "71"
         },
         {
-          "id": "src_1794935691924_dl4bl:85:server",
+          "id": "src_1794935691924_dl4bl:72:server",
           "name": "BKFC Fighting LIVE",
           "channelName": "BKFC Fighting LIVE",
           "logo": "",
@@ -2387,10 +2312,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "78a6c0a41972dfdba2145ae0ad4bd681",
-          "channelId": "85"
+          "channelId": "72"
         },
         {
-          "id": "src_1794935691924_dl4bl:95:server",
+          "id": "src_1794935691924_dl4bl:74:server",
           "name": "BBL Women's",
           "channelName": "BBL Women's",
           "logo": "",
@@ -2402,10 +2327,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "f6d81cac26c3f60b8da2f8cec8ed41fa",
-          "channelId": "95"
+          "channelId": "74"
         },
         {
-          "id": "src_1794935691924_dl4bl:120:server",
+          "id": "src_1794935691924_dl4bl:77:server",
           "name": "College GameDay",
           "channelName": "College GameDay",
           "logo": "",
@@ -2417,10 +2342,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "120"
+          "channelId": "77"
         },
         {
-          "id": "src_1794935691924_dl4bl:175:server",
+          "id": "src_1794935691924_dl4bl:85:server",
           "name": "AEW Collision",
           "channelName": "AEW Collision",
           "logo": "",
@@ -2432,10 +2357,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "175"
+          "channelId": "85"
         },
         {
-          "id": "src_1794935691924_dl4bl:180:server",
+          "id": "src_1794935691924_dl4bl:87:server",
           "name": "WWE RAW LIVE",
           "channelName": "WWE RAW LIVE",
           "logo": "",
@@ -2447,10 +2372,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "180"
+          "channelId": "87"
         },
         {
-          "id": "src_1794935691924_dl4bl:181:server",
+          "id": "src_1794935691924_dl4bl:88:server",
           "name": "AEW Dynamite LIVE",
           "channelName": "AEW Dynamite LIVE",
           "logo": "",
@@ -2462,10 +2387,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "e5250924f4b738905f7163a0134587a7",
-          "channelId": "181"
+          "channelId": "88"
         },
         {
-          "id": "src_1794935691924_dl4bl:185:server",
+          "id": "src_1794935691924_dl4bl:92:server",
           "name": "SailGP",
           "channelName": "SailGP",
           "logo": "",
@@ -2477,10 +2402,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "7de70b7e6a4f8b1bef9bbb8f0b5ae7fa",
-          "channelId": "185"
+          "channelId": "92"
         },
         {
-          "id": "src_1794935691924_dl4bl:187:server",
+          "id": "src_1794935691924_dl4bl:94:server",
           "name": "ILT T20",
           "channelName": "ILT T20",
           "logo": "",
@@ -2492,37 +2417,22 @@
           "visible": true,
           "pos": 1,
           "drm_key": "9376e065f14fada72557838d5cbb7002",
-          "channelId": "187"
+          "channelId": "94"
         },
         {
-          "id": "src_1794935691924_dl4bl:188:server",
-          "name": "Nedbank Golf Challenge - Day 2",
-          "channelName": "Nedbank Golf Challenge - Day 2",
+          "id": "src_1794935691924_dl4bl:1:server",
+          "name": "GOLF EVENTO",
+          "channelName": "GOLF EVENTO",
           "logo": "",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796417301~acl=/*~id=59490023225680663012524080472827~hmac=348c0dc223af1e1c5cf3443dc29c3b057bd3c2fe7151e3184857625692f27cd8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "188"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:199:server",
-          "name": "WWE Friday Night SmackDown",
-          "channelName": "WWE Friday Night SmackDown",
-          "logo": "",
-          "url": "https://trendy48.site/embed/m-wwe-friday-night-smackdown-1205",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmLicense=ab47a175b1912a7985daab1ac3ea160a",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "199"
+          "pos": 2,
+          "drm_key": "ab47a175b1912a7985daab1ac3ea160a",
+          "channelId": "1"
         }
       ],
       "pos": 6,

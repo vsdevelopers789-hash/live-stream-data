@@ -574,21 +574,6 @@
           "pos": 1,
           "drm_key": "f93631dcd02a31a70b3f6c7528ca577b:d9e393bc99b0565b2e229037cad18186",
           "channelId": "AMZNFD01"
-        },
-        {
-          "id": "src_1794921796408_i7s92:AMZN71DB:server",
-          "name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026",
-          "channelName": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/uiodbuw3wx/out/v1/6647ae913942469fb2ec48086ef2de63/cenc.mpd|drmLicense=ef5e0f308fecd37bc6a0695a1e77c7b7%3A26855bf8fc3c008b675a30b7d42cebdc",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "ef5e0f308fecd37bc6a0695a1e77c7b7:26855bf8fc3c008b675a30b7d42cebdc",
-          "channelId": "AMZN71DB"
         }
       ],
       "servers": [
@@ -636,21 +621,6 @@
           "pos": 1,
           "drm_key": "f93631dcd02a31a70b3f6c7528ca577b:d9e393bc99b0565b2e229037cad18186",
           "channelId": "AMZNFD01"
-        },
-        {
-          "id": "src_1794921796408_i7s92:AMZN71DB:server",
-          "name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026",
-          "channelName": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/uiodbuw3wx/out/v1/6647ae913942469fb2ec48086ef2de63/cenc.mpd|drmLicense=ef5e0f308fecd37bc6a0695a1e77c7b7%3A26855bf8fc3c008b675a30b7d42cebdc",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "ef5e0f308fecd37bc6a0695a1e77c7b7:26855bf8fc3c008b675a30b7d42cebdc",
-          "channelId": "AMZN71DB"
         }
       ],
       "pos": 3,

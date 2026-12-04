@@ -544,36 +544,6 @@
           "pos": 1,
           "drm_key": "0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb",
           "channelId": "AMZNB5EA"
-        },
-        {
-          "id": "src_1794921796408_i7s92:AMZN385A:server",
-          "name": "Kaun Banega Crorepati",
-          "channelName": "Kaun Banega Crorepati",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ccb19975-5f85-4f99-99d8-38cfa954a55a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/enzedjofp3/out/v1/3aecfbe085ab4379ae5cfaf259aee47f/cenc.mpd|drmLicense=4e36f71bbed9122eec9aa4b250ed3bd9%3Affbcd5ebfd6134118820a7fe917d4d65",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "4e36f71bbed9122eec9aa4b250ed3bd9:ffbcd5ebfd6134118820a7fe917d4d65",
-          "channelId": "AMZN385A"
-        },
-        {
-          "id": "src_1794921796408_i7s92:AMZNFD01:server",
-          "name": "Kon Honaar Crorepati",
-          "channelName": "Kon Honaar Crorepati",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1fe45320-9793-49be-87bd-fdd6de697401/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/inx1joqmfd/out/v1/f285d3694e0e47e1832ddb5ae26327a5/cenc.mpd|drmLicense=f93631dcd02a31a70b3f6c7528ca577b%3Ad9e393bc99b0565b2e229037cad18186",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "f93631dcd02a31a70b3f6c7528ca577b:d9e393bc99b0565b2e229037cad18186",
-          "channelId": "AMZNFD01"
         }
       ],
       "servers": [
@@ -591,36 +561,6 @@
           "pos": 1,
           "drm_key": "0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb",
           "channelId": "AMZNB5EA"
-        },
-        {
-          "id": "src_1794921796408_i7s92:AMZN385A:server",
-          "name": "Kaun Banega Crorepati",
-          "channelName": "Kaun Banega Crorepati",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ccb19975-5f85-4f99-99d8-38cfa954a55a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/enzedjofp3/out/v1/3aecfbe085ab4379ae5cfaf259aee47f/cenc.mpd|drmLicense=4e36f71bbed9122eec9aa4b250ed3bd9%3Affbcd5ebfd6134118820a7fe917d4d65",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "4e36f71bbed9122eec9aa4b250ed3bd9:ffbcd5ebfd6134118820a7fe917d4d65",
-          "channelId": "AMZN385A"
-        },
-        {
-          "id": "src_1794921796408_i7s92:AMZNFD01:server",
-          "name": "Kon Honaar Crorepati",
-          "channelName": "Kon Honaar Crorepati",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1fe45320-9793-49be-87bd-fdd6de697401/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/inx1joqmfd/out/v1/f285d3694e0e47e1832ddb5ae26327a5/cenc.mpd|drmLicense=f93631dcd02a31a70b3f6c7528ca577b%3Ad9e393bc99b0565b2e229037cad18186",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "f93631dcd02a31a70b3f6c7528ca577b:d9e393bc99b0565b2e229037cad18186",
-          "channelId": "AMZNFD01"
         }
       ],
       "pos": 3,

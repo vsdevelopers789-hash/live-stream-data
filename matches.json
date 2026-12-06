@@ -1789,51 +1789,6 @@
         },
         {
           "id": "src_1794935691924_dl4bl:3:server",
-          "name": "DARTS PDC",
-          "channelName": "DARTS PDC",
-          "logo": "",
-          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmLicense=7ed06b6908edc372f2cb8ef2df2615d0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "7ed06b6908edc372f2cb8ef2df2615d0",
-          "channelId": "3"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:4:server",
-          "name": "Horse Racing",
-          "channelName": "Horse Racing",
-          "logo": "",
-          "url": "http://193.47.62.55/hls/vavavavaq.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "4"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:5:server",
-          "name": "Snooker",
-          "channelName": "Snooker",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmLicense=552a78d1aeb74f1650d68255c5749408",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "552a78d1aeb74f1650d68255c5749408",
-          "channelId": "5"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:6:server",
           "name": "College GameDay",
           "channelName": "College GameDay",
           "logo": "",
@@ -1845,25 +1800,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "6"
+          "channelId": "3"
         },
         {
-          "id": "src_1794935691924_dl4bl:7:server",
-          "name": "ILT20",
-          "channelName": "ILT20",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd|drmLicense=d8e4818fd86361f9590f7b253c550ae4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "d8e4818fd86361f9590f7b253c550ae4",
-          "channelId": "7"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:8:server",
+          "id": "src_1794935691924_dl4bl:4:server",
           "name": "EPL Goal Rush",
           "channelName": "EPL Goal Rush",
           "logo": "",
@@ -1875,10 +1815,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "752ab3efc7eb3601c8d3c6b5a89ffa39",
-          "channelId": "8"
+          "channelId": "4"
         },
         {
-          "id": "src_1794935691924_dl4bl:69:server",
+          "id": "src_1794935691924_dl4bl:15:server",
           "name": "AEW Collision",
           "channelName": "AEW Collision",
           "logo": "",
@@ -1890,10 +1830,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "69"
+          "channelId": "15"
         },
         {
-          "id": "src_1794935691924_dl4bl:87:server",
+          "id": "src_1794935691924_dl4bl:33:server",
           "name": "SPORTS LIVE",
           "channelName": "SPORTS LIVE",
           "logo": "",
@@ -1905,10 +1845,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "5c8bb38d3758dca73ad0ba63d6ba2841",
-          "channelId": "87"
+          "channelId": "33"
         },
         {
-          "id": "src_1794935691924_dl4bl:106:server",
+          "id": "src_1794935691924_dl4bl:52:server",
           "name": "WWE RAW LIVE",
           "channelName": "WWE RAW LIVE",
           "logo": "",
@@ -1920,10 +1860,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "106"
+          "channelId": "52"
         },
         {
-          "id": "src_1794935691924_dl4bl:108:server",
+          "id": "src_1794935691924_dl4bl:54:server",
           "name": "WWE NXT LIVE",
           "channelName": "WWE NXT LIVE",
           "logo": "",
@@ -1935,10 +1875,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "108"
+          "channelId": "54"
         },
         {
-          "id": "src_1794935691924_dl4bl:109:server",
+          "id": "src_1794935691924_dl4bl:55:server",
           "name": "AEW",
           "channelName": "AEW",
           "logo": "",
@@ -1950,10 +1890,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "d52d7e9bc0bcd98787efd547ac91eca0",
-          "channelId": "109"
+          "channelId": "55"
         },
         {
-          "id": "src_1794935691924_dl4bl:111:server",
+          "id": "src_1794935691924_dl4bl:57:server",
           "name": "One Friday Fights",
           "channelName": "One Friday Fights",
           "logo": "",
@@ -1965,10 +1905,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "1b8743adee559f27845f55e8b4d639fe",
-          "channelId": "111"
+          "channelId": "57"
         },
         {
-          "id": "src_1794935691924_dl4bl:112:server",
+          "id": "src_1794935691924_dl4bl:58:server",
           "name": "WWE SmackDown LIVE",
           "channelName": "WWE SmackDown LIVE",
           "logo": "",
@@ -1980,10 +1920,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "112"
+          "channelId": "58"
         },
         {
-          "id": "src_1794935691924_dl4bl:119:server",
+          "id": "src_1794935691924_dl4bl:63:server",
           "name": "International League T20",
           "channelName": "International League T20",
           "logo": "",
@@ -1995,7 +1935,7 @@
           "visible": true,
           "pos": 1,
           "drm_key": "1049e3c18c18538025e783587bae0ec5",
-          "channelId": "119"
+          "channelId": "63"
         }
       ],
       "servers": [
@@ -2046,51 +1986,6 @@
         },
         {
           "id": "src_1794935691924_dl4bl:3:server",
-          "name": "DARTS PDC",
-          "channelName": "DARTS PDC",
-          "logo": "",
-          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmLicense=7ed06b6908edc372f2cb8ef2df2615d0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "7ed06b6908edc372f2cb8ef2df2615d0",
-          "channelId": "3"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:4:server",
-          "name": "Horse Racing",
-          "channelName": "Horse Racing",
-          "logo": "",
-          "url": "http://193.47.62.55/hls/vavavavaq.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "4"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:5:server",
-          "name": "Snooker",
-          "channelName": "Snooker",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmLicense=552a78d1aeb74f1650d68255c5749408",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "552a78d1aeb74f1650d68255c5749408",
-          "channelId": "5"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:6:server",
           "name": "College GameDay",
           "channelName": "College GameDay",
           "logo": "",
@@ -2102,25 +1997,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "6"
+          "channelId": "3"
         },
         {
-          "id": "src_1794935691924_dl4bl:7:server",
-          "name": "ILT20",
-          "channelName": "ILT20",
-          "logo": "",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd|drmLicense=d8e4818fd86361f9590f7b253c550ae4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "d8e4818fd86361f9590f7b253c550ae4",
-          "channelId": "7"
-        },
-        {
-          "id": "src_1794935691924_dl4bl:8:server",
+          "id": "src_1794935691924_dl4bl:4:server",
           "name": "EPL Goal Rush",
           "channelName": "EPL Goal Rush",
           "logo": "",
@@ -2132,10 +2012,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "752ab3efc7eb3601c8d3c6b5a89ffa39",
-          "channelId": "8"
+          "channelId": "4"
         },
         {
-          "id": "src_1794935691924_dl4bl:69:server",
+          "id": "src_1794935691924_dl4bl:15:server",
           "name": "AEW Collision",
           "channelName": "AEW Collision",
           "logo": "",
@@ -2147,10 +2027,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "69"
+          "channelId": "15"
         },
         {
-          "id": "src_1794935691924_dl4bl:87:server",
+          "id": "src_1794935691924_dl4bl:33:server",
           "name": "SPORTS LIVE",
           "channelName": "SPORTS LIVE",
           "logo": "",
@@ -2162,10 +2042,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "5c8bb38d3758dca73ad0ba63d6ba2841",
-          "channelId": "87"
+          "channelId": "33"
         },
         {
-          "id": "src_1794935691924_dl4bl:106:server",
+          "id": "src_1794935691924_dl4bl:52:server",
           "name": "WWE RAW LIVE",
           "channelName": "WWE RAW LIVE",
           "logo": "",
@@ -2177,10 +2057,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "106"
+          "channelId": "52"
         },
         {
-          "id": "src_1794935691924_dl4bl:108:server",
+          "id": "src_1794935691924_dl4bl:54:server",
           "name": "WWE NXT LIVE",
           "channelName": "WWE NXT LIVE",
           "logo": "",
@@ -2192,10 +2072,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "108"
+          "channelId": "54"
         },
         {
-          "id": "src_1794935691924_dl4bl:109:server",
+          "id": "src_1794935691924_dl4bl:55:server",
           "name": "AEW",
           "channelName": "AEW",
           "logo": "",
@@ -2207,10 +2087,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "d52d7e9bc0bcd98787efd547ac91eca0",
-          "channelId": "109"
+          "channelId": "55"
         },
         {
-          "id": "src_1794935691924_dl4bl:111:server",
+          "id": "src_1794935691924_dl4bl:57:server",
           "name": "One Friday Fights",
           "channelName": "One Friday Fights",
           "logo": "",
@@ -2222,10 +2102,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "1b8743adee559f27845f55e8b4d639fe",
-          "channelId": "111"
+          "channelId": "57"
         },
         {
-          "id": "src_1794935691924_dl4bl:112:server",
+          "id": "src_1794935691924_dl4bl:58:server",
           "name": "WWE SmackDown LIVE",
           "channelName": "WWE SmackDown LIVE",
           "logo": "",
@@ -2237,10 +2117,10 @@
           "visible": true,
           "pos": 1,
           "drm_key": "",
-          "channelId": "112"
+          "channelId": "58"
         },
         {
-          "id": "src_1794935691924_dl4bl:119:server",
+          "id": "src_1794935691924_dl4bl:63:server",
           "name": "International League T20",
           "channelName": "International League T20",
           "logo": "",
@@ -2252,7 +2132,7 @@
           "visible": true,
           "pos": 1,
           "drm_key": "1049e3c18c18538025e783587bae0ec5",
-          "channelId": "119"
+          "channelId": "63"
         }
       ],
       "pos": 6,

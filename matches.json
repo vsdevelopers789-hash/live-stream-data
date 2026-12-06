@@ -1738,7 +1738,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 2,
           "drm_key": "ab47a175b1912a7985daab1ac3ea160a",
           "channelId": "1"
         },
@@ -1753,7 +1753,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 3,
           "drm_key": "e5250924f4b738905f7163a0134587a7",
           "channelId": "2"
         },
@@ -1768,7 +1768,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 4,
           "drm_key": "",
           "channelId": "3"
         },
@@ -1783,7 +1783,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 5,
           "drm_key": "752ab3efc7eb3601c8d3c6b5a89ffa39",
           "channelId": "4"
         },
@@ -1798,7 +1798,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 6,
           "drm_key": "",
           "channelId": "15"
         },
@@ -1813,7 +1813,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 7,
           "drm_key": "5c8bb38d3758dca73ad0ba63d6ba2841",
           "channelId": "33"
         },
@@ -1828,7 +1828,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 8,
           "drm_key": "",
           "channelId": "52"
         },
@@ -1843,7 +1843,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 9,
           "drm_key": "",
           "channelId": "54"
         },
@@ -1858,7 +1858,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 10,
           "drm_key": "d52d7e9bc0bcd98787efd547ac91eca0",
           "channelId": "55"
         },
@@ -1873,7 +1873,7 @@
           "playerType": "dash",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 11,
           "drm_key": "1b8743adee559f27845f55e8b4d639fe",
           "channelId": "57"
         },
@@ -1888,7 +1888,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 12,
           "drm_key": "",
           "channelId": "58"
         },
@@ -1903,7 +1903,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 13,
           "drm_key": "1049e3c18c18538025e783587bae0ec5",
           "channelId": "63"
         }
@@ -1935,7 +1935,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 2,
           "drm_key": "ab47a175b1912a7985daab1ac3ea160a",
           "channelId": "1"
         },
@@ -1950,7 +1950,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 3,
           "drm_key": "e5250924f4b738905f7163a0134587a7",
           "channelId": "2"
         },
@@ -1965,7 +1965,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 4,
           "drm_key": "",
           "channelId": "3"
         },
@@ -1980,7 +1980,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 5,
           "drm_key": "752ab3efc7eb3601c8d3c6b5a89ffa39",
           "channelId": "4"
         },
@@ -1995,7 +1995,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 6,
           "drm_key": "",
           "channelId": "15"
         },
@@ -2010,7 +2010,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 7,
           "drm_key": "5c8bb38d3758dca73ad0ba63d6ba2841",
           "channelId": "33"
         },
@@ -2025,7 +2025,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 8,
           "drm_key": "",
           "channelId": "52"
         },
@@ -2040,7 +2040,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 9,
           "drm_key": "",
           "channelId": "54"
         },
@@ -2055,7 +2055,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 10,
           "drm_key": "d52d7e9bc0bcd98787efd547ac91eca0",
           "channelId": "55"
         },
@@ -2070,7 +2070,7 @@
           "playerType": "dash",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 11,
           "drm_key": "1b8743adee559f27845f55e8b4d639fe",
           "channelId": "57"
         },
@@ -2085,7 +2085,7 @@
           "playerType": "hls",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 12,
           "drm_key": "",
           "channelId": "58"
         },
@@ -2100,7 +2100,7 @@
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
-          "pos": 1,
+          "pos": 13,
           "drm_key": "1049e3c18c18538025e783587bae0ec5",
           "channelId": "63"
         }

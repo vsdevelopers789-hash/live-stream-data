@@ -1786,36 +1786,36 @@
       "serversVisible": true,
       "links": [
         {
-          "id": "src_1794922668394_vblpy:AMZN57A3:server",
-          "name": "1st T20I - 10 Dec 2026",
-          "channelName": "1st T20I - 10 Dec 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.166e0694-047c-45de-a021-57fab89bf6a3/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd|drmLicense=0ebd4f5a0757a7ded99e63d77422f0ba%3A42de845bd6fe92cc10577b95dacb25d2",
+          "id": "src_1794922668394_vblpy:AMZN8225:server",
+          "name": "AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026",
+          "channelName": "AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026",
+          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ad59b7d5-1c12-48a1-b2c0-821eff71eb25/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd|drmLicense=7b035e10cb9acfd69d130dff66fdb3a0%3A9303e767283ca956acde1a31808e56fd",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
           "pos": 1,
-          "drm_key": "0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2",
-          "channelId": "AMZN57A3"
+          "drm_key": "7b035e10cb9acfd69d130dff66fdb3a0:9303e767283ca956acde1a31808e56fd",
+          "channelId": "AMZN8225"
         }
       ],
       "servers": [
         {
-          "id": "src_1794922668394_vblpy:AMZN57A3:server",
-          "name": "1st T20I - 10 Dec 2026",
-          "channelName": "1st T20I - 10 Dec 2026",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.166e0694-047c-45de-a021-57fab89bf6a3/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd|drmLicense=0ebd4f5a0757a7ded99e63d77422f0ba%3A42de845bd6fe92cc10577b95dacb25d2",
+          "id": "src_1794922668394_vblpy:AMZN8225:server",
+          "name": "AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026",
+          "channelName": "AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026",
+          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ad59b7d5-1c12-48a1-b2c0-821eff71eb25/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd|drmLicense=7b035e10cb9acfd69d130dff66fdb3a0%3A9303e767283ca956acde1a31808e56fd",
           "headers": {},
           "isBrowser": false,
           "playerType": "file",
           "sourceManaged": true,
           "visible": true,
           "pos": 1,
-          "drm_key": "0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2",
-          "channelId": "AMZN57A3"
+          "drm_key": "7b035e10cb9acfd69d130dff66fdb3a0:9303e767283ca956acde1a31808e56fd",
+          "channelId": "AMZN8225"
         }
       ],
       "pos": 12,

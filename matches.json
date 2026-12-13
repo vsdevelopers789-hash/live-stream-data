@@ -3605,7 +3605,7 @@
       "timezone": "Asia/Kolkata",
       "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
       "pos": 4,
-      "visible": false,
+      "visible": true,
       "serversVisible": true,
       "streamTimerEnabled": false,
       "links": [
@@ -3782,7 +3782,7 @@
       "timezone": "Asia/Kolkata",
       "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
       "pos": 5,
-      "visible": false,
+      "visible": true,
       "serversVisible": true,
       "streamTimerEnabled": false,
       "links": [

@@ -4262,7 +4262,9 @@
       "pos": 12,
       "_createdLocally": 1796751412695,
       "_adminDeleted": true,
-      "_deletedAt": 1797185620633
+      "_deletedAt": 1797185620633,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185634945
     },
     {
       "id": "B0HRJH7F28",

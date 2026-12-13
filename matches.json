@@ -2288,7 +2288,10 @@
           "licenseUrl": ""
         }
       ],
-      "_createdLocally": 1796002319199
+      "_createdLocally": 1796002319199,
+      "_permanentDeleted": true,
+      "_adminDeleted": true,
+      "_permanentlyDeletedAt": 1797185708314
     },
     {
       "id": "B0HSB34X4S",

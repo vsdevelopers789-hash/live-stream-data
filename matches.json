@@ -3723,7 +3723,9 @@
       ],
       "_createdLocally": 1796565472291,
       "_adminDeleted": true,
-      "_deletedAt": 1797149847076
+      "_deletedAt": 1797149847076,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797149865789
     },
     {
       "id": "network_src_1794922668394_vblpy",
@@ -3819,7 +3821,9 @@
       "pos": 12,
       "_createdLocally": 1796751412695,
       "_adminDeleted": true,
-      "_deletedAt": 1797149849172
+      "_deletedAt": 1797149849172,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797149868458
     },
     {
       "id": "4251071",
@@ -3914,7 +3918,9 @@
       ],
       "_createdLocally": 1796751426622,
       "_adminDeleted": true,
-      "_deletedAt": 1797149851325
+      "_deletedAt": 1797149851325,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797149858597
     }
   ]
 }

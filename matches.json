@@ -4441,7 +4441,9 @@
       ],
       "_createdLocally": 1796565472291,
       "_adminDeleted": true,
-      "_deletedAt": 1797185622080
+      "_deletedAt": 1797185622080,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185627950
     }
   ]
 }

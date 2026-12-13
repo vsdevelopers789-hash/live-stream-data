@@ -4071,7 +4071,9 @@
       ],
       "_createdLocally": 1796751435375,
       "_adminDeleted": true,
-      "_deletedAt": 1797185613942
+      "_deletedAt": 1797185613942,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185647163
     },
     {
       "id": "4251071",

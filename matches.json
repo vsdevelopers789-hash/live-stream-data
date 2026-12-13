@@ -3572,7 +3572,9 @@
       ],
       "_createdLocally": 1796117315062,
       "_adminDeleted": true,
-      "_deletedAt": 1797185738565
+      "_deletedAt": 1797185738565,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185777345
     },
     {
       "id": "network_src_1794935691924_dl4bl",

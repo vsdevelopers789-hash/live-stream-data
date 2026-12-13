@@ -138,8 +138,8 @@
   ],
   "category_visibility": {
     "Cricket": true,
-    "IPL": true,
-    "Football": true,
+    "IPL": false,
+    "Football": false,
     "Others": true
   },
   "sub_categories": {

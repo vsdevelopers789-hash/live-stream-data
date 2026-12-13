@@ -134,6 +134,11 @@
       "id": "src_1794935691924_dl4bl",
       "label": "Aryan Sports",
       "url": "https://aryanstreamspro.pages.dev/api/sports"
+    },
+    {
+      "id": "src_1797150747027_anvtf",
+      "label": "Sonu1",
+      "url": "https://sonujson-v5.pages.dev/Data/sports.json"
     }
   ],
   "category_visibility": {

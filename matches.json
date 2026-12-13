@@ -678,6 +678,96 @@
         }
       ],
       "_createdLocally": 1797150198801
+    },
+    {
+      "id": "network_src_1794922823167_damyl",
+      "fb_key": "network_src_1794922823167_damyl",
+      "_dbSource": "github",
+      "_isAutoFeedMatch": true,
+      "isChannelCard": true,
+      "isNetworkCard": true,
+      "sourceId": "src_1794922823167_damyl",
+      "sourceLabel": "Fancode",
+      "channelName": "Fancode",
+      "title": "Fancode",
+      "channelLogo": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+      "card": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+      "cat": "Others",
+      "sub_cat": "Channel Network",
+      "groupTitle": "Others",
+      "t1": "Fancode",
+      "t2": "",
+      "t1_img": "",
+      "t2_img": "",
+      "isLive": true,
+      "isFinished": false,
+      "isOthers": false,
+      "status": "live",
+      "time": "",
+      "visible": true,
+      "serversVisible": true,
+      "links": [
+        {
+          "name": "Finals",
+          "channelName": "Finals",
+          "channelId": "4251347",
+          "logo": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/1080p.m3u8",
+          "drm_key": "",
+          "headers": {},
+          "playerType": "hls",
+          "isBrowser": false,
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1
+        },
+        {
+          "name": "Ctr Jk Tyre Incrc",
+          "channelName": "Ctr Jk Tyre Incrc",
+          "channelId": "4251348",
+          "logo": "https://www.fancode.com/skillup-uploads/cms-media/JK-Tyre_fc-web_1796994868748.jpg",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251348_english_hls_744230c64c6486_1ta-di_h264/1080p.m3u8",
+          "drm_key": "",
+          "headers": {},
+          "playerType": "hls",
+          "isBrowser": false,
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 2
+        }
+      ],
+      "servers": [
+        {
+          "name": "Finals",
+          "channelName": "Finals",
+          "channelId": "4251347",
+          "logo": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/1080p.m3u8",
+          "drm_key": "",
+          "headers": {},
+          "playerType": "hls",
+          "isBrowser": false,
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1
+        },
+        {
+          "name": "Ctr Jk Tyre Incrc",
+          "channelName": "Ctr Jk Tyre Incrc",
+          "channelId": "4251348",
+          "logo": "https://www.fancode.com/skillup-uploads/cms-media/JK-Tyre_fc-web_1796994868748.jpg",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251348_english_hls_744230c64c6486_1ta-di_h264/1080p.m3u8",
+          "drm_key": "",
+          "headers": {},
+          "playerType": "hls",
+          "isBrowser": false,
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 2
+        }
+      ],
+      "pos": 3,
+      "_createdLocally": 1797150222828
     }
   ],
   "deleted_matches": [

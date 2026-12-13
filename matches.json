@@ -3035,7 +3035,9 @@
       ],
       "_createdLocally": 1795941303230,
       "_adminDeleted": true,
-      "_deletedAt": 1797185732571
+      "_deletedAt": 1797185732571,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185803621
     },
     {
       "id": "B0HP3ZTL65",

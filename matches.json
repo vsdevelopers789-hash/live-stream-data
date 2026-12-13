@@ -4123,7 +4123,9 @@
       ],
       "_createdLocally": 1796064286590,
       "_adminDeleted": true,
-      "_deletedAt": 1797185742551
+      "_deletedAt": 1797185742551,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185759627
     },
     {
       "id": "B0HMH452DJ",

@@ -3188,7 +3188,9 @@
       ],
       "_createdLocally": 1796212316105,
       "_adminDeleted": true,
-      "_deletedAt": 1797149839895
+      "_deletedAt": 1797149839895,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797149892332
     },
     {
       "id": "B0HQP2FZQN",
@@ -3367,7 +3369,9 @@
       ],
       "_createdLocally": 1795941303230,
       "_adminDeleted": true,
-      "_deletedAt": 1797149842028
+      "_deletedAt": 1797149842028,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797149887665
     },
     {
       "id": "B0HSBCC3QL",

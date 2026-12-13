@@ -4028,7 +4028,9 @@
       "pos": 6,
       "_createdLocally": 1796212401242,
       "_adminDeleted": true,
-      "_deletedAt": 1797185740323
+      "_deletedAt": 1797185740323,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797185766429
     },
     {
       "id": "4251061",

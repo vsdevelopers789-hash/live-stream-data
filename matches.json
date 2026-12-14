@@ -63,274 +63,11 @@
       "_createdLocally": 1795590726288
     }
   ],
-  "cloudflare_deleted_matches": [],
-  "stream_sources": [
-    {
-      "id": "src_1794739811501_3nw9e",
-      "label": "Sony Network All Channel's",
-      "url": "https://aryanstreams.pages.dev/data/sony_m3u8.json?t=1794279938700"
-    },
-    {
-      "id": "src_1794739825590_w03hb",
-      "label": "sony",
-      "url": "https://pastefy.app/6wOwFjlG/raw"
-    },
-    {
-      "id": "src_1794739841837_2eml6",
-      "label": "GitHub",
-      "url": "https://raw.githubusercontent.com/ARYANBHAIcool/aryanstreams2/main/data/willow.json?_=1794287007254"
-    },
-    {
-      "id": "src_1794921796408_i7s92",
-      "label": "Willow",
-      "url": "https://sonujson-v5.pages.dev/Data/willow.json"
-    },
-    {
-      "id": "src_1794922140089_4rzbr",
-      "label": "Football_Sonu",
-      "url": "https://sonujson-v7.pages.dev/Data/events/football.json"
-    },
-    {
-      "id": "src_1794922441692_fn188",
-      "label": "Cricket Data",
-      "url": "https://sonujson-v7.pages.dev/Data/events/cricket.json"
-    },
-    {
-      "id": "src_1794922668394_vblpy",
-      "label": "Willow Sonu-2",
-      "url": "https://sonujson-v5.pages.dev/Data/willow.json?t=1794921957417"
-    },
-    {
-      "id": "src_1794922823167_damyl",
-      "label": "Fancode",
-      "url": "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json?t=1794921957644"
-    },
-    {
-      "id": "src_1794922971999_kaxvm",
-      "label": "World Sports",
-      "url": "https://matchdekho.in/api/world-sports.json?t=1794921957701"
-    },
-    {
-      "id": "src_1794923292875_qz2qb",
-      "label": "Sony Sports",
-      "url": "https://raw.githubusercontent.com/kajju027/SonyLiv-Events-Json/refs/heads/main/sonyliv.json?t=1794921957903"
-    },
-    {
-      "id": "src_1794923444154_ql600",
-      "label": "News Feed",
-      "url": "https://asppv.pages.dev/news/data.json"
-    },
-    {
-      "id": "src_1794923643713_ccoqu",
-      "label": "Hero Sports",
-      "url": "https://asppv.pages.dev/data/hero.json?t=1794922017354"
-    },
-    {
-      "id": "src_1794934985690_eu2gr",
-      "label": "All In One",
-      "url": "https://sonujson-v6.pages.dev/Data/events/allinone.json"
-    },
-    {
-      "id": "src_1794935691924_dl4bl",
-      "label": "Aryan Sports",
-      "url": "https://aryanstreamspro.pages.dev/api/sports"
-    }
-  ],
-  "category_visibility": {
-    "Cricket": true,
-    "IPL": true,
-    "Football": true,
-    "Others": true
-  },
-  "sub_categories": {
-    "Cricket": {},
-    "IPL": {},
-    "Football": {}
-  },
-  "matches": [
-    {
-      "id": "B0HMH452DJ",
-      "fb_key": "gh_1797150350808_2",
-      "_dbSource": "github",
-      "sourceId": "src_1794921796408_i7s92",
-      "sourceMatchId": "B0HMH452DJ",
-      "_isAutoFeedMatch": true,
-      "cat": "Cricket",
-      "sub_cat": "India vs. Sri Lanka",
-      "t1": "India",
-      "t2": "Sri Lanka",
-      "t1_score": "",
-      "t2_score": "",
-      "ticker": "India vs. Sri Lanka LIVE",
-      "tickerEnabled": false,
-      "innings": "LIVE",
-      "t1_img": "https://flagcdn.com/w160/in.png",
-      "t2_img": "https://flagcdn.com/w160/lk.png",
-      "card": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.25e80488-0aba-4013-8c2c-2fe1b1739cc1/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "isLive": true,
-      "isFinished": false,
-      "finishedDate": "",
-      "isOthers": false,
-      "status": "live",
-      "time": "1:30 PM IST",
-      "timezone": "Asia/Kolkata",
-      "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-      "pos": 4,
-      "visible": true,
-      "serversVisible": true,
-      "streamTimerEnabled": false,
-      "links": [
-        {
-          "name": "India vs. Sri Lanka (CnpTV bombay_server)",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV cloudfront_server)",
-          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 2,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV amazon_server)",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 3,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV fastly_server)",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 4,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV akamai_server)",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 5,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        }
-      ],
-      "servers": [
-        {
-          "name": "India vs. Sri Lanka (CnpTV bombay_server)",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV cloudfront_server)",
-          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 2,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV amazon_server)",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 3,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV fastly_server)",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 4,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "India vs. Sri Lanka (CnpTV akamai_server)",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmLicense=4722382c52d4e27c56a0c59583d71573%3A90174c2428c052854108140800fb7db0",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 5,
-          "drm_key": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        }
-      ],
-      "_createdLocally": 1797150350808
-    }
-  ],
-  "deleted_matches": [
+  "cloudflare_deleted_matches": [
     {
       "id": "B0HMC669H2",
       "fb_key": "gh_1796002319199_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794739841837_2eml6",
       "sourceMatchId": "B0HMC669H2",
       "_isAutoFeedMatch": true,
@@ -510,7 +247,7 @@
     {
       "id": "B0HSB34X4S",
       "fb_key": "gh_1796064243931_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794739841837_2eml6",
       "sourceMatchId": "B0HSB34X4S",
       "_isAutoFeedMatch": true,
@@ -830,7 +567,7 @@
     {
       "id": "B0HLPZMRSV",
       "fb_key": "gh_1796789122181_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HLPZMRSV",
       "_isAutoFeedMatch": true,
@@ -1011,7 +748,7 @@
     {
       "id": "4249040",
       "fb_key": "gh_1796751452046_3",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922823167_damyl",
       "sourceMatchId": "4249040",
       "_isAutoFeedMatch": true,
@@ -1108,7 +845,7 @@
     {
       "id": "4249039",
       "fb_key": "gh_1796751443653_2",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922823167_damyl",
       "sourceMatchId": "4249039",
       "_isAutoFeedMatch": true,
@@ -1205,7 +942,7 @@
     {
       "id": "network_src_1794739825590_w03hb",
       "fb_key": "network_src_1794739825590_w03hb",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "_isAutoFeedMatch": true,
       "isChannelCard": true,
       "isNetworkCard": true,
@@ -2209,7 +1946,7 @@
     {
       "id": "4248766",
       "fb_key": "gh_1796751435375_1",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922823167_damyl",
       "sourceMatchId": "4248766",
       "_isAutoFeedMatch": true,
@@ -2306,7 +2043,7 @@
     {
       "id": "4251071",
       "fb_key": "gh_1796751426622_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922823167_damyl",
       "sourceMatchId": "4251071",
       "_isAutoFeedMatch": true,
@@ -2403,7 +2140,7 @@
     {
       "id": "network_src_1794922668394_vblpy",
       "fb_key": "network_src_1794922668394_vblpy",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "_isAutoFeedMatch": true,
       "isChannelCard": true,
       "isNetworkCard": true,
@@ -2501,7 +2238,7 @@
     {
       "id": "B0HRJH7F28",
       "fb_key": "gh_1796565472291_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794739841837_2eml6",
       "sourceMatchId": "B0HRJH7F28",
       "_isAutoFeedMatch": true,
@@ -2682,7 +2419,7 @@
     {
       "id": "B0HSBCC3QL",
       "fb_key": "gh_1796212327393_1",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HSBCC3QL",
       "_isAutoFeedMatch": true,
@@ -2863,7 +2600,7 @@
     {
       "id": "B0HQP2FZQN",
       "fb_key": "gh_1795941303230_2",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HQP2FZQN",
       "_isAutoFeedMatch": true,
@@ -3044,7 +2781,7 @@
     {
       "id": "B0HP3ZTL65",
       "fb_key": "gh_1796212316104_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HP3ZTL65",
       "_isAutoFeedMatch": true,
@@ -3225,7 +2962,7 @@
     {
       "id": "B0HRK6KBWB",
       "fb_key": "gh_1796117324018_1",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HRK6KBWB",
       "_isAutoFeedMatch": true,
@@ -3406,7 +3143,7 @@
     {
       "id": "B0HRNV9VKC",
       "fb_key": "gh_1796117315062_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HRNV9VKC",
       "_isAutoFeedMatch": true,
@@ -3587,7 +3324,7 @@
     {
       "id": "network_src_1794935691924_dl4bl",
       "fb_key": "network_src_1794935691924_dl4bl",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "_isAutoFeedMatch": true,
       "isChannelCard": true,
       "isNetworkCard": true,
@@ -4045,7 +3782,7 @@
     {
       "id": "4251061",
       "fb_key": "gh_1796064286590_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922823167_damyl",
       "sourceMatchId": "4251061",
       "_isAutoFeedMatch": true,
@@ -4142,7 +3879,7 @@
     {
       "id": "B0HMH452DJ",
       "fb_key": "gh_1797150695544_2",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794921796408_i7s92",
       "sourceMatchId": "B0HMH452DJ",
       "_isAutoFeedMatch": true,
@@ -4323,7 +4060,7 @@
     {
       "id": "B0HMH452DJ",
       "fb_key": "gh_1797150417488_2",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922668394_vblpy",
       "sourceMatchId": "B0HMH452DJ",
       "_isAutoFeedMatch": true,
@@ -4501,5 +4238,90 @@
       "_permanentDeleted": true,
       "_permanentlyDeletedAt": 1797185748977
     }
-  ]
+  ],
+  "stream_sources": [
+    {
+      "id": "src_1794739811501_3nw9e",
+      "label": "Sony Network All Channel's",
+      "url": "https://aryanstreams.pages.dev/data/sony_m3u8.json?t=1794279938700"
+    },
+    {
+      "id": "src_1794739825590_w03hb",
+      "label": "sony",
+      "url": "https://pastefy.app/6wOwFjlG/raw"
+    },
+    {
+      "id": "src_1794739841837_2eml6",
+      "label": "GitHub",
+      "url": "https://raw.githubusercontent.com/ARYANBHAIcool/aryanstreams2/main/data/willow.json?_=1794287007254"
+    },
+    {
+      "id": "src_1794921796408_i7s92",
+      "label": "Willow",
+      "url": "https://sonujson-v5.pages.dev/Data/willow.json"
+    },
+    {
+      "id": "src_1794922140089_4rzbr",
+      "label": "Football_Sonu",
+      "url": "https://sonujson-v7.pages.dev/Data/events/football.json"
+    },
+    {
+      "id": "src_1794922441692_fn188",
+      "label": "Cricket Data",
+      "url": "https://sonujson-v7.pages.dev/Data/events/cricket.json"
+    },
+    {
+      "id": "src_1794922668394_vblpy",
+      "label": "Willow Sonu-2",
+      "url": "https://sonujson-v5.pages.dev/Data/willow.json?t=1794921957417"
+    },
+    {
+      "id": "src_1794922823167_damyl",
+      "label": "Fancode",
+      "url": "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json?t=1794921957644"
+    },
+    {
+      "id": "src_1794922971999_kaxvm",
+      "label": "World Sports",
+      "url": "https://matchdekho.in/api/world-sports.json?t=1794921957701"
+    },
+    {
+      "id": "src_1794923292875_qz2qb",
+      "label": "Sony Sports",
+      "url": "https://raw.githubusercontent.com/kajju027/SonyLiv-Events-Json/refs/heads/main/sonyliv.json?t=1794921957903"
+    },
+    {
+      "id": "src_1794923444154_ql600",
+      "label": "News Feed",
+      "url": "https://asppv.pages.dev/news/data.json"
+    },
+    {
+      "id": "src_1794923643713_ccoqu",
+      "label": "Hero Sports",
+      "url": "https://asppv.pages.dev/data/hero.json?t=1794922017354"
+    },
+    {
+      "id": "src_1794934985690_eu2gr",
+      "label": "All In One",
+      "url": "https://sonujson-v6.pages.dev/Data/events/allinone.json"
+    },
+    {
+      "id": "src_1794935691924_dl4bl",
+      "label": "Aryan Sports",
+      "url": "https://aryanstreamspro.pages.dev/api/sports"
+    }
+  ],
+  "category_visibility": {
+    "Cricket": true,
+    "IPL": true,
+    "Football": true,
+    "Others": true
+  },
+  "sub_categories": {
+    "Cricket": {},
+    "IPL": {},
+    "Football": {}
+  },
+  "matches": [],
+  "deleted_matches": []
 }

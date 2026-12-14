@@ -4240,364 +4240,11 @@
       "_deletedAt": 1797269741634,
       "_permanentDeleted": true,
       "_permanentlyDeletedAt": 1797269752487
-    }
-  ],
-  "stream_sources": [
-    {
-      "id": "src_1794739811501_3nw9e",
-      "label": "Sony Network All Channel's",
-      "url": "https://aryanstreams.pages.dev/data/sony_m3u8.json?t=1794279938700"
     },
-    {
-      "id": "src_1794739825590_w03hb",
-      "label": "sony",
-      "url": "https://pastefy.app/6wOwFjlG/raw"
-    },
-    {
-      "id": "src_1794739841837_2eml6",
-      "label": "GitHub",
-      "url": "https://raw.githubusercontent.com/ARYANBHAIcool/aryanstreams2/main/data/willow.json?_=1794287007254"
-    },
-    {
-      "id": "src_1794921796408_i7s92",
-      "label": "Willow",
-      "url": "https://sonujson-v5.pages.dev/Data/willow.json"
-    },
-    {
-      "id": "src_1794922140089_4rzbr",
-      "label": "Football_Sonu",
-      "url": "https://sonujson-v7.pages.dev/Data/events/football.json"
-    },
-    {
-      "id": "src_1794922441692_fn188",
-      "label": "Cricket Data",
-      "url": "https://sonujson-v7.pages.dev/Data/events/cricket.json"
-    },
-    {
-      "id": "src_1794922823167_damyl",
-      "label": "Fancode",
-      "url": "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json?t=1794921957644"
-    },
-    {
-      "id": "src_1794922971999_kaxvm",
-      "label": "World Sports",
-      "url": "https://matchdekho.in/api/world-sports.json?t=1794921957701"
-    },
-    {
-      "id": "src_1794923292875_qz2qb",
-      "label": "Sony Sports",
-      "url": "https://raw.githubusercontent.com/kajju027/SonyLiv-Events-Json/refs/heads/main/sonyliv.json?t=1794921957903"
-    },
-    {
-      "id": "src_1794923444154_ql600",
-      "label": "News Feed",
-      "url": "https://asppv.pages.dev/news/data.json"
-    },
-    {
-      "id": "src_1794923643713_ccoqu",
-      "label": "Hero Sports",
-      "url": "https://asppv.pages.dev/data/hero.json?t=1794922017354"
-    },
-    {
-      "id": "src_1794934985690_eu2gr",
-      "label": "All In One",
-      "url": "https://sonujson-v6.pages.dev/Data/events/allinone.json"
-    },
-    {
-      "id": "src_1794935691924_dl4bl",
-      "label": "Aryan Sports",
-      "url": "https://aryanstreamspro.pages.dev/api/sports"
-    }
-  ],
-  "permanently_deleted_source_keys": [],
-  "category_visibility": {
-    "Cricket": true,
-    "IPL": true,
-    "Football": true,
-    "Others": true
-  },
-  "sub_categories": {
-    "Cricket": {},
-    "IPL": {},
-    "Football": {}
-  },
-  "matches": [
-    {
-      "id": "4251427",
-      "fb_key": "gh_1797270515910_1",
-      "_dbSource": "github",
-      "sourceId": "src_1794922823167_damyl",
-      "sourceMatchId": "4251427",
-      "_isAutoFeedMatch": true,
-      "cat": "Hockey",
-      "sub_cat": "Spain Women Vs Germany Women",
-      "t1": "Spain Women",
-      "t2": "Germany Women",
-      "t1_score": "",
-      "t2_score": "",
-      "ticker": "Spain Women Vs Germany Women LIVE",
-      "tickerEnabled": false,
-      "innings": "LIVE",
-      "t1_img": "https://flagcdn.com/w160/un.png",
-      "t2_img": "https://flagcdn.com/w160/un.png",
-      "card": "https://www.fancode.com/skillup-uploads/cms-media/4251427_53183_SPA-W_GER-W_FC-App.jpg",
-      "isLive": true,
-      "isFinished": false,
-      "finishedDate": "",
-      "isOthers": false,
-      "status": "live",
-      "time": "",
-      "timezone": "Asia/Kolkata",
-      "drm_key": "",
-      "pos": 2,
-      "visible": true,
-      "serversVisible": true,
-      "streamTimerEnabled": false,
-      "links": [
-        {
-          "name": "Spain Women Vs Germany Women (Streams primary)",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251427_english_hls_9791f02efc19095_2ta-di_h264/1080p.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "drmProtected": false,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "Spain Women Vs Germany Women (Streams fancode_cdn)",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251427_english_hls_9791f02efc19095_2ta-di_h264/index.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 2,
-          "drm_key": "",
-          "drmProtected": false,
-          "drmSystem": "",
-          "licenseUrl": ""
-        }
-      ],
-      "servers": [
-        {
-          "name": "Spain Women Vs Germany Women (Streams primary)",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251427_english_hls_9791f02efc19095_2ta-di_h264/1080p.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "drmProtected": false,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "Spain Women Vs Germany Women (Streams fancode_cdn)",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251427_english_hls_9791f02efc19095_2ta-di_h264/index.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 2,
-          "drm_key": "",
-          "drmProtected": false,
-          "drmSystem": "",
-          "licenseUrl": ""
-        }
-      ],
-      "_createdLocally": 1797270515910
-    },
-    {
-      "id": "B0HQCN32F8",
-      "fb_key": "gh_1797270565182_0",
-      "_dbSource": "github",
-      "sourceId": "src_1794921796408_i7s92",
-      "sourceMatchId": "B0HQCN32F8",
-      "_isAutoFeedMatch": true,
-      "cat": "Cricket",
-      "sub_cat": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals",
-      "t1": "Abu Dhabi Knight Riders",
-      "t2": "Dubai Capitals",
-      "t1_score": "",
-      "t2_score": "",
-      "ticker": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals LIVE",
-      "tickerEnabled": false,
-      "innings": "LIVE",
-      "t1_img": "https://flagcdn.com/w160/un.png",
-      "t2_img": "https://flagcdn.com/w160/un.png",
-      "card": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d95a6a47-c1b7-4134-bce0-eaa73f74824a/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "isLive": true,
-      "isFinished": false,
-      "finishedDate": "",
-      "isOthers": false,
-      "status": "live",
-      "time": "7:30 PM IST",
-      "timezone": "Asia/Kolkata",
-      "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-      "pos": 3,
-      "visible": true,
-      "serversVisible": true,
-      "streamTimerEnabled": false,
-      "links": [
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV bombay_server)",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV cloudfront_server)",
-          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 2,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV amazon_server)",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 3,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV fastly_server)",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 4,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV akamai_server)",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 5,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        }
-      ],
-      "servers": [
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV bombay_server)",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV cloudfront_server)",
-          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 2,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV amazon_server)",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 3,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV fastly_server)",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 4,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        },
-        {
-          "name": "International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals (CnpTV akamai_server)",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd|drmLicense=b2d98b78521fa2008e1eb0422a441346%3A6b216e3bf0481768548f07e2001597e4",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "file",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 5,
-          "drm_key": "b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4",
-          "drmProtected": true,
-          "drmSystem": "",
-          "licenseUrl": ""
-        }
-      ],
-      "_createdLocally": 1797270565182
-    }
-  ],
-  "deleted_matches": [
     {
       "id": "4251078",
       "fb_key": "gh_1797270508174_0",
-      "_dbSource": "github",
+      "_dbSource": "cloudflare",
       "sourceId": "src_1794922823167_damyl",
       "sourceMatchId": "4251078",
       "_isAutoFeedMatch": true,
@@ -4689,5 +4336,87 @@
       "_adminDeleted": true,
       "_deletedAt": 1797270649974
     }
-  ]
+  ],
+  "stream_sources": [
+    {
+      "id": "src_1794739811501_3nw9e",
+      "label": "Sony Network All Channel's",
+      "url": "https://aryanstreams.pages.dev/data/sony_m3u8.json?t=1794279938700"
+    },
+    {
+      "id": "src_1794739825590_w03hb",
+      "label": "sony",
+      "url": "https://pastefy.app/6wOwFjlG/raw"
+    },
+    {
+      "id": "src_1794739841837_2eml6",
+      "label": "GitHub",
+      "url": "https://raw.githubusercontent.com/ARYANBHAIcool/aryanstreams2/main/data/willow.json?_=1794287007254"
+    },
+    {
+      "id": "src_1794921796408_i7s92",
+      "label": "Willow",
+      "url": "https://sonujson-v5.pages.dev/Data/willow.json"
+    },
+    {
+      "id": "src_1794922140089_4rzbr",
+      "label": "Football_Sonu",
+      "url": "https://sonujson-v7.pages.dev/Data/events/football.json"
+    },
+    {
+      "id": "src_1794922441692_fn188",
+      "label": "Cricket Data",
+      "url": "https://sonujson-v7.pages.dev/Data/events/cricket.json"
+    },
+    {
+      "id": "src_1794922823167_damyl",
+      "label": "Fancode",
+      "url": "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json?t=1794921957644"
+    },
+    {
+      "id": "src_1794922971999_kaxvm",
+      "label": "World Sports",
+      "url": "https://matchdekho.in/api/world-sports.json?t=1794921957701"
+    },
+    {
+      "id": "src_1794923292875_qz2qb",
+      "label": "Sony Sports",
+      "url": "https://raw.githubusercontent.com/kajju027/SonyLiv-Events-Json/refs/heads/main/sonyliv.json?t=1794921957903"
+    },
+    {
+      "id": "src_1794923444154_ql600",
+      "label": "News Feed",
+      "url": "https://asppv.pages.dev/news/data.json"
+    },
+    {
+      "id": "src_1794923643713_ccoqu",
+      "label": "Hero Sports",
+      "url": "https://asppv.pages.dev/data/hero.json?t=1794922017354"
+    },
+    {
+      "id": "src_1794934985690_eu2gr",
+      "label": "All In One",
+      "url": "https://sonujson-v6.pages.dev/Data/events/allinone.json"
+    },
+    {
+      "id": "src_1794935691924_dl4bl",
+      "label": "Aryan Sports",
+      "url": "https://aryanstreamspro.pages.dev/api/sports"
+    }
+  ],
+  "permanently_deleted_source_keys": [],
+  "category_visibility": {
+    "Cricket": true,
+    "IPL": true,
+    "Football": true,
+    "Others": true
+  },
+  "sub_categories": {
+    "Cricket": {},
+    "IPL": {},
+    "Football": {}
+  },
+  "matches": [],
+  "deleted_matches": [],
+  "permanent_deleted_ids": []
 }

@@ -4237,7 +4237,9 @@
       "pos": 13,
       "_createdLocally": 1795590726288,
       "_adminDeleted": true,
-      "_deletedAt": 1797269661744
+      "_deletedAt": 1797269661744,
+      "_permanentDeleted": true,
+      "_permanentlyDeletedAt": 1797269668392
     }
   ],
   "stream_sources": [

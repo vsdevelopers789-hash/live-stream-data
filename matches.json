@@ -4511,7 +4511,100 @@
     "IPL": {},
     "Football": {}
   },
-  "matches": [],
-  "deleted_matches": [],
-  "permanent_deleted_ids": []
+  "matches": [
+    {
+      "id": "4249535",
+      "fb_key": "gh_1797300945383_0",
+      "_dbSource": "github",
+      "sourceId": "src_1794922823167_damyl",
+      "sourceMatchId": "4249535",
+      "_isAutoFeedMatch": true,
+      "cat": "Cricket",
+      "sub_cat": "Act Meteors Vs New South Wales Breakers",
+      "t1": "Act Meteors",
+      "t2": "New South Wales Breakers",
+      "t1_score": "",
+      "t2_score": "",
+      "ticker": "Act Meteors Vs New South Wales Breakers LIVE",
+      "tickerEnabled": false,
+      "innings": "LIVE",
+      "t1_img": "https://flagcdn.com/w160/un.png",
+      "t2_img": "https://flagcdn.com/w160/un.png",
+      "card": "https://www.fancode.com/skillup-uploads/cms-media/4249535_53075_AM-W_NSW-W_fc-web.jpg",
+      "isLive": true,
+      "isFinished": false,
+      "finishedDate": "",
+      "isOthers": false,
+      "status": "live",
+      "time": "",
+      "timezone": "Asia/Kolkata",
+      "drm_key": "",
+      "pos": 1,
+      "visible": true,
+      "serversVisible": true,
+      "streamTimerEnabled": false,
+      "links": [
+        {
+          "name": "Act Meteors Vs New South Wales Breakers (Streams primary)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/1080p.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        },
+        {
+          "name": "Act Meteors Vs New South Wales Breakers (Streams fancode_cdn)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/index.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 2,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        }
+      ],
+      "servers": [
+        {
+          "name": "Act Meteors Vs New South Wales Breakers (Streams primary)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/1080p.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        },
+        {
+          "name": "Act Meteors Vs New South Wales Breakers (Streams fancode_cdn)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/index.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 2,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        }
+      ],
+      "_createdLocally": 1797300945383
+    }
+  ],
+  "deleted_matches": []
 }

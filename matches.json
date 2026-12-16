@@ -4511,69 +4511,7 @@
     "IPL": {},
     "Football": {}
   },
-  "matches": [
-    {
-      "id": "network_src_1794921796408_i7s92",
-      "fb_key": "network_src_1794921796408_i7s92",
-      "_dbSource": "github",
-      "_isAutoFeedMatch": true,
-      "isChannelCard": true,
-      "isNetworkCard": true,
-      "sourceId": "src_1794921796408_i7s92",
-      "sourceLabel": "Willow",
-      "channelName": "Willow",
-      "title": "Willow",
-      "channelLogo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "card": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "cat": "Others",
-      "sub_cat": "Channel Network",
-      "groupTitle": "Others",
-      "t1": "Willow",
-      "t2": "",
-      "t1_img": "",
-      "t2_img": "",
-      "isLive": true,
-      "isFinished": false,
-      "isOthers": false,
-      "status": "live",
-      "time": "",
-      "visible": true,
-      "serversVisible": true,
-      "links": [
-        {
-          "name": "IPL 2027 Player Auction - IPL 2027 Auction",
-          "channelName": "IPL 2027 Player Auction - IPL 2027 Auction",
-          "channelId": "B0HT8CPHTK",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmLicense=cd502992984f0196acf899b6979489c9%3Aea0e1fe8b328277c5db17d6008b697a7",
-          "drm_key": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
-          "headers": {},
-          "playerType": "file",
-          "isBrowser": false,
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1
-        }
-      ],
-      "servers": [
-        {
-          "name": "IPL 2027 Player Auction - IPL 2027 Auction",
-          "channelName": "IPL 2027 Player Auction - IPL 2027 Auction",
-          "channelId": "B0HT8CPHTK",
-          "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-          "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmLicense=cd502992984f0196acf899b6979489c9%3Aea0e1fe8b328277c5db17d6008b697a7",
-          "drm_key": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
-          "headers": {},
-          "playerType": "file",
-          "isBrowser": false,
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1
-        }
-      ],
-      "pos": 1,
-      "_createdLocally": 1797412136774
-    }
-  ],
-  "deleted_matches": []
+  "matches": [],
+  "deleted_matches": [],
+  "permanent_deleted_ids": []
 }

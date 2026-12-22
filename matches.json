@@ -4569,6 +4569,7 @@
       "url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
     }
   ],
+  "permanently_deleted_source_keys": [],
   "category_visibility": {
     "Cricket": true,
     "IPL": true,

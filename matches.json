@@ -5143,7 +5143,7 @@
       "status": "live",
       "time": "",
       "timezone": "Asia/Calcutta",
-      "drm_key": "",
+      "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
       "pos": 999,
       "visible": true,
       "serversVisible": true,
@@ -5152,84 +5152,144 @@
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV fastly_server1)",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 1,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV amazon_server1)",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 2,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV akamai_server1)",
           "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 3,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV cloudfront_server1)",
           "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 4,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (Alpha Cloudfront Server 2)",
           "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 5,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         }
       ],
       "servers": [
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV fastly_server1)",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 1,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV amazon_server1)",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 2,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV akamai_server1)",
           "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 3,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (CnpTV cloudfront_server1)",
           "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 4,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades (Alpha Cloudfront Server 2)",
           "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd|drmLicense=0a1b5aebb086d5765b8b970dde0b154d%3A41942588e7a50f0bc20c4da6957edddb",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 5,
-          "sourceManaged": true
+          "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         }
       ],
       "_createdLocally": 1797956056485,
@@ -5279,7 +5339,7 @@
       "status": "live",
       "time": "",
       "timezone": "Asia/Calcutta",
-      "drm_key": "",
+      "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
       "pos": 1,
       "visible": true,
       "serversVisible": true,
@@ -5288,84 +5348,144 @@
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV bombay_server)",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 1,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV cloudfront_server)",
           "url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 2,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV amazon_server)",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 3,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV fastly_server)",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 4,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV akamai_server)",
           "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 5,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         }
       ],
       "servers": [
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV bombay_server)",
           "url": "https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 1,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV cloudfront_server)",
           "url": "https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 2,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV amazon_server)",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 3,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV fastly_server)",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 4,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         },
         {
           "name": "Sri Lanka tour of India 2026 - 1st T20I - India vs Sri Lanka (CnpTV akamai_server)",
           "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd|drmLicense=9462863cec81e52e085be6f0f34e9a74%3Abecb52bf23db292ea249e5417d396f24",
-          "visible": true,
+          "headers": {},
           "isBrowser": false,
+          "playerType": "file",
+          "sourceManaged": true,
+          "visible": true,
           "pos": 5,
-          "sourceManaged": true
+          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+          "drmProtected": true,
+          "drmSystem": "",
+          "licenseUrl": ""
         }
       ],
       "_createdLocally": 1797956078942,

@@ -4337,6 +4337,101 @@
       "_deletedAt": 1797270649974
     },
     {
+      "id": "4251078",
+      "fb_key": "gh_1797270508174_0",
+      "_dbSource": "cloudflare",
+      "sourceId": "src_1794922823167_damyl",
+      "sourceMatchId": "4251078",
+      "_isAutoFeedMatch": true,
+      "cat": "Cricket",
+      "sub_cat": "Dubai Capitals Vs Abu Dhabi Knight Riders",
+      "t1": "Dubai Capitals",
+      "t2": "Abu Dhabi Knight Riders",
+      "t1_score": "",
+      "t2_score": "",
+      "ticker": "Dubai Capitals Vs Abu Dhabi Knight Riders LIVE",
+      "tickerEnabled": false,
+      "innings": "LIVE",
+      "t1_img": "https://flagcdn.com/w160/un.png",
+      "t2_img": "https://flagcdn.com/w160/un.png",
+      "card": "https://www.fancode.com/skillup-uploads/cms-media/4251078_53162_ADKR_DC_FC-APP.jpg",
+      "isLive": true,
+      "isFinished": false,
+      "finishedDate": "",
+      "isOthers": false,
+      "status": "live",
+      "time": "",
+      "timezone": "Asia/Kolkata",
+      "drm_key": "",
+      "pos": 1,
+      "visible": false,
+      "serversVisible": true,
+      "streamTimerEnabled": false,
+      "links": [
+        {
+          "name": "Dubai Capitals Vs Abu Dhabi Knight Riders (Streams primary)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251078_english_hls_4d3b0d7dee31746_1ta-di_h264/1080p.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        },
+        {
+          "name": "Dubai Capitals Vs Abu Dhabi Knight Riders (Streams fancode_cdn)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251078_english_hls_4d3b0d7dee31746_1ta-di_h264/index.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 2,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        }
+      ],
+      "servers": [
+        {
+          "name": "Dubai Capitals Vs Abu Dhabi Knight Riders (Streams primary)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251078_english_hls_4d3b0d7dee31746_1ta-di_h264/1080p.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 1,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        },
+        {
+          "name": "Dubai Capitals Vs Abu Dhabi Knight Riders (Streams fancode_cdn)",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251078_english_hls_4d3b0d7dee31746_1ta-di_h264/index.m3u8",
+          "headers": {},
+          "isBrowser": false,
+          "playerType": "hls",
+          "sourceManaged": true,
+          "visible": true,
+          "pos": 2,
+          "drm_key": "",
+          "drmProtected": false,
+          "drmSystem": "",
+          "licenseUrl": ""
+        }
+      ],
+      "_createdLocally": 1797270508174,
+      "_adminDeleted": true,
+      "_deletedAt": 1797270649974
+    },
+    {
       "id": "network_src_1794921796408_i7s92",
       "fb_key": "network_src_1794921796408_i7s92",
       "_dbSource": "cloudflare",
@@ -4400,7 +4495,7 @@
       "pos": 2,
       "_createdLocally": 1797427291322,
       "_adminDeleted": true,
-      "_deletedAt": 1798381754145
+      "_deletedAt": 1798383635166
     }
   ],
   "stream_sources": [
@@ -4473,11 +4568,6 @@
       "id": "src_1797956259741_0d1fx",
       "label": "SRH",
       "url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
-    },
-    {
-      "id": "src_1798380542577_zxygj",
-      "label": "json 10",
-      "url": "https://json-v10.pages.dev/Data/sports.json"
     }
   ],
   "permanently_deleted_source_keys": [],

@@ -4567,6 +4567,11 @@
       "id": "src_1797956259741_0d1fx",
       "label": "SRH",
       "url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json"
+    },
+    {
+      "id": "src_1798380508869_k30qa",
+      "label": "india srilanka",
+      "url": "https://indiavssrilankalive.pages.dev/id.json"
     }
   ],
   "permanently_deleted_source_keys": [],

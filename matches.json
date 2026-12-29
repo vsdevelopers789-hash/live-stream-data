@@ -4582,71 +4582,7 @@
     "IPL": {},
     "Football": {}
   },
-  "matches": [
-    {
-      "id": "network_src_1794739841837_2eml6",
-      "fb_key": "network_src_1794739841837_2eml6",
-      "_dbSource": "github",
-      "_isAutoFeedMatch": true,
-      "isChannelCard": true,
-      "isNetworkCard": true,
-      "sourceId": "src_1794739841837_2eml6",
-      "sourceLabel": "GitHub",
-      "channelName": "GitHub",
-      "title": "GitHub",
-      "channelLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "card": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "cat": "Others",
-      "sub_cat": "Channel Network",
-      "groupTitle": "Others",
-      "t1": "GitHub",
-      "t2": "",
-      "t1_img": "",
-      "t2_img": "",
-      "isLive": true,
-      "isFinished": false,
-      "isOthers": false,
-      "status": "live",
-      "time": "",
-      "visible": true,
-      "serversVisible": true,
-      "links": [
-        {
-          "id": "src_1794739841837_2eml6:d3-t20-trophy:server",
-          "name": "D3 T20 Trophy",
-          "channelName": "D3 T20 Trophy",
-          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "d3-t20-trophy"
-        }
-      ],
-      "servers": [
-        {
-          "id": "src_1794739841837_2eml6:d3-t20-trophy:server",
-          "name": "D3 T20 Trophy",
-          "channelName": "D3 T20 Trophy",
-          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "headers": {},
-          "isBrowser": false,
-          "playerType": "hls",
-          "sourceManaged": true,
-          "visible": true,
-          "pos": 1,
-          "drm_key": "",
-          "channelId": "d3-t20-trophy"
-        }
-      ],
-      "pos": 1,
-      "_createdLocally": 1798506372569
-    }
-  ],
-  "deleted_matches": []
+  "matches": [],
+  "deleted_matches": [],
+  "permanent_deleted_ids": []
 }
